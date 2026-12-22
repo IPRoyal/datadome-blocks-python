@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": "request-id-123",
+  "error": {
+    "code": -32000,
+    "message": "Access denied",
+    "data": {
+      "type": "https://docs.datadome.co/docs/error-agent-blocked",
+      "explanation": "This agent or its activity is not authorized to access this resource. Possible causes include the agent not being permitted to access this resource, abnormally high request rate, missing or malformed protocol headers, or anomalous request patterns."
+    }
+  }
+}

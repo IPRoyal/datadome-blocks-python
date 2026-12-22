@@ -1,0 +1,7 @@
+{
+  "status": 403,
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "source": "Hand-built: the payload is copied from DataDome's 'Error: Agent Blocked' docs page. The docs don't give the HTTP status; 403 is an assumption. Not a capture."
+}

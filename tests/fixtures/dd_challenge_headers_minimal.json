@@ -1,0 +1,10 @@
+{
+  "status": 403,
+  "headers": {
+    "Content-Type": "text/html;charset=utf-8",
+    "X-DataDome": "protected",
+    "X-DD-B": "1",
+    "Set-Cookie": "datadome=ah78; Path=/"
+  },
+  "source": "Hand-built from DataDome's Protection API docs (example headers X-DD-B: 1, X-DataDome: protected, Set-Cookie: datadome=ah78). Not a capture."
+}

@@ -1,0 +1,10 @@
+{
+  "status": 403,
+  "headers": {
+    "Content-Type": "text/html;charset=utf-8",
+    "X-DataDome": "protected",
+    "X-DD-B": "1",
+    "Set-Cookie": "datadome=placeholder-cookie-value; Path=/"
+  },
+  "source": "Hand-built: the Protection API docs' example headers (X-DD-B: 1, X-DataDome: protected, the datadome cookie) and a placeholder body that loads a script from ct.captcha-delivery.com, the host the JavaScript Tag docs' CSP section lists for response pages. Not DataDome's page. Not a capture."
+}

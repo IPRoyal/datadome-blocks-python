@@ -1,0 +1,8 @@
+{
+  "status": 429,
+  "headers": {
+    "Content-Type": "text/plain",
+    "Retry-After": "12"
+  },
+  "source": "Hand-built: a plain 429 with Retry-After in seconds (RFC 6585, RFC 9110), with no DataDome markers. Not a capture."
+}

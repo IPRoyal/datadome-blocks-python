@@ -1,0 +1,10 @@
+{
+  "status": 403,
+  "headers": {
+    "Content-Type": "application/json",
+    "X-DataDome": "protected",
+    "X-DD-B": "1",
+    "Set-Cookie": "datadome=placeholder-cookie-value; Path=/"
+  },
+  "source": "Hand-built: the Protection API docs' example headers (X-DD-B: 1, X-DataDome: protected, the datadome cookie) and the JSON challenge form {\"url\": \"https://geo.captcha-delivery.com/captcha/?...\"} from DataDome's SDK docs, with a placeholder query string. Not a capture."
+}

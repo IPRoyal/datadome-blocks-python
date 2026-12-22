@@ -1,0 +1,8 @@
+{
+  "status": 403,
+  "headers": {
+    "Content-Type": "text/html",
+    "X-DataDome": "protected"
+  },
+  "source": "Hand-built: a 403 from a site behind DataDome with no response page and no X-DD-B header, e.g. the site's own server refusing the request. Not a capture."
+}

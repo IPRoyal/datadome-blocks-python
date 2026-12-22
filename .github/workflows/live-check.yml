@@ -1,0 +1,26 @@
+name: live check
+
+# Run by hand from the Actions tab. Needs two repository or organization
+# secrets: IPROYAL_USERNAME and IPROYAL_PASSWORD. Optional:
+# IPROYAL_MOBILE_URLS (comma-separated mobile proxy URLs) and
+# DATADOME_TEST_URL (a page on a site you run, or whose owner allows the test).
+on:
+  workflow_dispatch:
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Check the proxies and the client through IPRoyal
+        env:
+          IPROYAL_USERNAME: ${{ secrets.IPROYAL_USERNAME }}
+          IPROYAL_PASSWORD: ${{ secrets.IPROYAL_PASSWORD }}
+          IPROYAL_MOBILE_URLS: ${{ secrets.IPROYAL_MOBILE_URLS }}
+          DATADOME_TEST_URL: ${{ secrets.DATADOME_TEST_URL }}
+        run: python scripts/live_check.py

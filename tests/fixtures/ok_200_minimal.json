@@ -1,0 +1,8 @@
+{
+  "status": 200,
+  "headers": {
+    "Content-Type": "text/html",
+    "Set-Cookie": "datadome=ok-cookie-value; Max-Age=31536000; Path=/"
+  },
+  "source": "Hand-built: a normal page from a site that sets the datadome cookie (DataDome docs: Cookies and stored data). Not a capture."
+}

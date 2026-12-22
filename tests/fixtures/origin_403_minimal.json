@@ -1,0 +1,8 @@
+{
+  "status": 403,
+  "headers": {
+    "Content-Type": "text/html",
+    "Server": "nginx"
+  },
+  "source": "Hand-built: a 403 with no sign of DataDome. Not a capture."
+}
